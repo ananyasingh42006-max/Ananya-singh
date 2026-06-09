@@ -1,1 +1,2 @@
-# Ananya-singh
+#C Mini project
+To draw stdio object
